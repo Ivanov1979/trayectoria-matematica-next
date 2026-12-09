@@ -84,7 +84,6 @@ restricted to individual resource types.
 
 The resources must support:
 
-- Recordar.
 - Comprender.
 - Aplicar.
 - Analizar.
